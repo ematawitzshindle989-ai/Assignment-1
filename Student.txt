@@ -1,0 +1,40 @@
+// Online C# Editor for free
+// Write, Edit and Run your C# code using C# Online Compiler
+
+using System;
+
+class HelloWorld {
+    static void Main(string[] args) {
+
+        // ----- STUDENT OBJECTS -----
+        Student s1 = new Student("2023001", "Maria Santos", "BS Computer Science");
+
+        s1.DisplayInfo();
+ 
+    }
+}
+
+
+// ================= STUDENT CLASS =================
+class Student {
+
+    // FIELDS
+    private string studentID;
+    private string name;
+    private string course;
+
+    // CONSTRUCTOR
+    public Student(string studentID, string name, string course) {
+        this.studentID = studentID;
+        this.name = name;
+        this.course = course;
+    }
+
+    // METHOD
+    public void DisplayInfo() {
+        Console.WriteLine("Student ID: " + studentID);
+        Console.WriteLine("Name: " + name);
+        Console.WriteLine("Course: " + course);
+        Console.WriteLine();
+    }
+}
